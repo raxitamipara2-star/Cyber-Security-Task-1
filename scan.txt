@@ -1,0 +1,79 @@
+# Nmap 7.98 scan initiated Thu Feb 12 18:01:02 2026 as: nmap -sS -oN scan.txt 192.168.1.0/24
+Nmap scan report for 192.168.1.1
+Host is up (0.0069s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT    STATE    SERVICE
+21/tcp  open     ftp
+22/tcp  filtered ssh
+53/tcp  open     domain
+80/tcp  open     http
+443/tcp open     https
+MAC Address: B4:86:18:3A:E9:20 (GX India Pvt)
+
+Nmap scan report for 192.168.1.33
+Host is up (0.033s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT  STATE    SERVICE
+7/tcp filtered echo
+MAC Address: 12:43:D2:F6:CA:5E (Unknown)
+
+Nmap scan report for 192.168.1.47
+Host is up (0.0096s latency).
+All 1000 scanned ports on 192.168.1.47 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 76:44:99:EF:75:C0 (Unknown)
+
+Nmap scan report for 192.168.1.53
+Host is up (0.020s latency).
+All 1000 scanned ports on 192.168.1.53 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 1A:E7:65:CE:D6:0A (Unknown)
+
+Nmap scan report for 192.168.1.84
+Host is up (0.046s latency).
+All 1000 scanned ports on 192.168.1.84 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: C2:1C:9A:46:F8:ED (Unknown)
+
+Nmap scan report for 192.168.1.89
+Host is up (0.023s latency).
+All 1000 scanned ports on 192.168.1.89 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: BE:3B:A7:EF:DB:D5 (Unknown)
+
+Nmap scan report for 192.168.1.92
+Host is up (0.031s latency).
+All 1000 scanned ports on 192.168.1.92 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 66:83:CE:C6:CE:97 (Unknown)
+
+Nmap scan report for 192.168.1.94
+Host is up (0.017s latency).
+All 1000 scanned ports on 192.168.1.94 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 86:A7:BA:8B:3D:B7 (Unknown)
+
+Nmap scan report for 192.168.1.99
+Host is up (0.038s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT  STATE    SERVICE
+7/tcp filtered echo
+MAC Address: 1E:B7:5F:84:A7:F7 (Unknown)
+
+Nmap scan report for 192.168.1.100
+Host is up (0.011s latency).
+All 1000 scanned ports on 192.168.1.100 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: BA:AE:2A:6D:F0:67 (Unknown)
+
+Nmap scan report for host.docker.internal (192.168.1.52)
+Host is up (0.00042s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+3306/tcp open  mysql
+7070/tcp open  realserver
+
+# Nmap done at Thu Feb 12 18:01:33 2026 -- 256 IP addresses (11 hosts up) scanned in 30.49 seconds
